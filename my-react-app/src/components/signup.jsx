@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 function Signup() {
     return (
 <div>
-     <h1>SignUp</h1>
+     <h1 className="text-dark">SignUp</h1>
      <p>Username</p>
      <p>email</p>
       <hr />

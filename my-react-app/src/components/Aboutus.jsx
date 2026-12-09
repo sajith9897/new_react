@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 function Aboutus() {
     return (
 <div>
-     <h1>About Us</h1>
+     <h1 className="text-dark">About Us</h1>
      <p>
          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut

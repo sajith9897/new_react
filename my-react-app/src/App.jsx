@@ -1,5 +1,4 @@
-import React , { useState } from 'react';
-import Navbar from './components/Navbar';
+import Navbar from "./components/Navbar";
 
 function App() {
   return(
@@ -7,6 +6,7 @@ function App() {
     <Navbar/>
     <p>Home component </p>
   </div>
+  
 );
 }
 
